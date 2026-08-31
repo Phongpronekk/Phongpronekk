@@ -5,7 +5,9 @@ My name is Le Cao Phong. I am currently a student at the Posts and Telecommunica
 
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/phong.le.442344/)
 
-![Phong's github stats](https://github-readme-stats.vercel.app/api?username=Phongpronekk&show_icons=true&theme=tokyonight&hide=contribs,prs,issues)
+### 📊 GitHub Stats:
+
+![Phong's github stats](https://github-readme-stats.shion.dev/api?username=Phongpronekk&theme=radical&hide_border=false&include_all_commits=false&count_private=false)
 
 <a href="https://github.com/Phongpronekk/plant-disease-detection/">
   <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=Phongpronekk&repo=plant-disease-detection&theme=radical" />
