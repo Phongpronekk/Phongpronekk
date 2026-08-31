@@ -10,36 +10,36 @@ My name is Le Cao Phong. I am currently a student at the Posts and Telecommunica
 ![Phong's github stats](https://github-readme-stats.shion.dev/api?username=Phongpronekk&theme=radical&hide_border=false&include_all_commits=false&count_private=false)
 
 <a href="https://github.com/Phongpronekk/plant-disease-detection/">
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=Phongpronekk&repo=plant-disease-detection&theme=radical" />
+  <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=Phongpronekk&repo=plant-disease-detection&theme=radical" />
 </a>
 <a href="https://github.com/Phongpronekk/the-demographic-dividend-trap/">
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=Phongpronekk&repo=the-demographic-dividend-trap&theme=merko" />
+  <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=Phongpronekk&repo=the-demographic-dividend-trap&theme=merko" />
 </a>
 
 <a href="https://github.com/Phongpronekk/CodePTIT-CPP/">
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=Phongpronekk&repo=CodePTIT-CPP&theme=gruvbox" />
+  <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=Phongpronekk&repo=CodePTIT-CPP&theme=gruvbox" />
 </a>
 <a href="https://github.com/Phongpronekk/CodePTIT-DSA/">
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=Phongpronekk&repo=CodePTIT-DSA&theme=dark" />
+  <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=Phongpronekk&repo=CodePTIT-DSA&theme=dark" />
 </a>
 
 <a href="https://github.com/Phongpronekk/CodePTIT-Python/">
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=Phongpronekk&repo=CodePTIT-Python&theme=onedark" />
+  <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=Phongpronekk&repo=CodePTIT-Python&theme=onedark" />
 </a>
 <a href="https://github.com/Phongpronekk/CodePTIT-Java/">
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=Phongpronekk&repo=CodePTIT-Java&theme=cobalt" />
+  <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=Phongpronekk&repo=CodePTIT-Java&theme=cobalt" />
 </a>
 
 <a href="https://github.com/Phongpronekk/PTIT-TRR1/">
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=Phongpronekk&repo=PTIT-TRR1&theme=synthwave" />
+  <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=Phongpronekk&repo=PTIT-TRR1&theme=synthwave" />
 </a>
 <a href="https://github.com/Phongpronekk/CodePTIT-TRR2/">
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=Phongpronekk&repo=CodePTIT-TRR2&theme=highcontrast" />
+  <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=Phongpronekk&repo=CodePTIT-TRR2&theme=highcontrast" />
 </a>
 
 <a href="https://github.com/Phongpronekk/PTIT-KTMT/">
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=Phongpronekk&repo=PTIT-KTMT&theme=dracula" />
+  <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=Phongpronekk&repo=PTIT-KTMT&theme=dracula" />
 </a>
 <a href="https://github.com/Phongpronekk/PTIT-SQL/">
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=Phongpronekk&repo=PTIT-SQL&theme=radical" />
+  <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=Phongpronekk&repo=PTIT-SQL&theme=radical" />
 </a>
