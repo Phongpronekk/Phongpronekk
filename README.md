@@ -1,4 +1,4 @@
-### HELLO, NICE TO MEET YOU 👋👋👋
+### HELLO, NICE TO MEET YOU 🐧💔🥀
 My name is Le Cao Phong. I am currently a student at the Posts and Telecommunications Institute of Technology (PTIT). I am interested in and currently exploring AI and Machine Learning.<br>
 
 ## 📫 How to reach me:
